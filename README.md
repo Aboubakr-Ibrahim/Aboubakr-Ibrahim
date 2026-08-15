@@ -83,6 +83,7 @@ Biomedical engineering internship focused on X-ray and digital-radiography syste
 ## Connect with me
 
 - [LinkedIn](https://www.linkedin.com/in/aboubakr-ibrahim-45435a246)
+- [Biomedical portfolio](https://aboubakr-ibrahim-biomedical-profile.vercel.app/#top)
 - GitHub: [@Aboubakr-Ibrahim](https://github.com/Aboubakr-Ibrahim)
 - Location: Istanbul, Türkiye
 
